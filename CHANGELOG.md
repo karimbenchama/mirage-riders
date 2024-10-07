@@ -3,3 +3,4 @@
 - 2024-10-04: fix mint logic edge case
 - 2024-10-06: update README with setup instructions
 - 2024-10-06: wire up wallet connect
+- 2024-10-07: document deployment steps
