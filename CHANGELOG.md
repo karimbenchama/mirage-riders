@@ -5,3 +5,4 @@
 - 2024-10-06: wire up wallet connect
 - 2024-10-07: document deployment steps
 - 2024-10-07: add .env.example
+- 2024-10-10: add collection config
