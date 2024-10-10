@@ -7,3 +7,4 @@
 - 2024-10-07: add .env.example
 - 2024-10-10: add collection config
 - 2024-10-10: add .env.example
+- 2024-10-10: add pinata upload helper
