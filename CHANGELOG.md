@@ -11,3 +11,4 @@
 - 2024-10-25: fix nonce handling in mint
 - 2024-10-25: add frontend skeleton
 - 2024-10-26: add whitelist merkle verification
+- 2024-10-26: update license headers
